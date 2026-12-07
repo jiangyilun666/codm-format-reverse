@@ -1,0 +1,24 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- 生成物 / 游戏资产（不入库）---
+out/
+*.glb
+*.obj
+*.npy
+*.bin
+*.pak
+*.cpak
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 测试临时目录
+codm_test_*/

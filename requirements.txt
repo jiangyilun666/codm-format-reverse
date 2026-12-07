@@ -1,0 +1,5 @@
+zstandard>=0.22.0
+numpy>=1.24
+Pillow>=10.0
+UnityPy>=1.10
+lz4>=4.3
