@@ -1,5 +1,9 @@
 # CODM Format Reverse
 
+[![CI](https://github.com/jiangyilun666/codm-format-reverse/actions/workflows/ci.yml/badge.svg)](https://github.com/jiangyilun666/codm-format-reverse/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jiangyilun666/codm-format-reverse)](https://github.com/jiangyilun666/codm-format-reverse/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > 一个纯静态、纯 Python 的《使命召唤手游》(CODM) 私有资产格式逆向解析框架。
 >
 > **A pure-Python, fully static reverse-engineering framework for Call of Duty: Mobile's proprietary asset pipeline.**
